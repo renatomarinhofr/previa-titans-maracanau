@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Titans Maracanaú — box de CrossFit e Hybrid no Jereissati, Maracanaú-CE. Desafie-se, supere-se, conquiste. Aceita Wellhub e TotalPass." />
+<link rel="icon" href="data:," />
+<title>Titans Maracanaú — CrossFit e Hybrid | Prévia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0a0c09;
+    --bg-2:#12140f;
+    --bg-3:#1b1e16;
+    --ink:#f4f6ef;
+    --ink-2:#c9cdc0;
+    --ink-3:#939a89;
+    --line:rgba(255,255,255,.12);
+    --brand:#3cdc28;
+    --brand-text:#3cdc28;
+    --brand-ink:#08130a;
+    --amber:#ffb800;
+    --amber-ink:#171100;
+    --wa:#22c15e;
+    --wa-ink:#04160a;
+    --radius:18px;
+    --bottom-padding:0px;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f3f4ee;
+      --bg-2:#ffffff;
+      --bg-3:#e7e9df;
+      --ink:#14160f;
+      --ink-2:#484d3f;
+      --ink-3:#767c6c;
+      --line:rgba(18,26,8,.14);
+      --brand-text:#1c7a0d;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Barlow",system-ui,-apple-system,Segoe UI,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.5;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  button,[role="button"],a.btn,a.chip-link,summary{min-height:44px}
+  .wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+  @media(min-width:720px){.wrap{width:min(1160px,100% - 48px)}}
+  .logo-svg{display:block}
+
+  /* ---------- Preview banner ---------- */
+  .preview-banner{
+    background:var(--amber);
+    color:#171100;
+    font-size:.86rem;
+    font-weight:600;
+  }
+  .preview-banner .wrap{
+    display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;
+    padding-top:9px;padding-bottom:9px;
+  }
+  .preview-banner strong{
+    font-family:"Anton",sans-serif;font-weight:400;letter-spacing:.06em;
+    text-transform:uppercase;font-size:.82rem;
+    background:#171100;color:var(--amber);
+    padding:3px 8px;border-radius:4px;white-space:nowrap;
+  }
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:30;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  header.site .wrap{
+    display:flex;align-items:center;gap:14px;
+    padding-top:8px;padding-bottom:8px;
+  }
+  .brand-lockup{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+  .brand-lockup .logo-svg{width:46px;height:46px}
+  .brand-txt{display:flex;flex-direction:column;line-height:1}
+  .brand-txt b{font-family:"Anton",sans-serif;font-weight:400;font-size:1.3rem;letter-spacing:.04em;text-transform:uppercase}
+  .brand-txt b span{color:var(--brand-text)}
+  .brand-txt small{font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3);margin-top:3px}
+  nav.main-nav{display:none;margin-inline:auto;gap:26px}
+  nav.main-nav a{
+    text-decoration:none;font-weight:700;font-size:.95rem;color:var(--ink-2);
+    display:inline-flex;align-items:center;min-height:44px;
+  }
+  nav.main-nav a:hover{color:var(--ink)}
+  @media(min-width:900px){nav.main-nav{display:flex}}
+  .head-actions{display:flex;gap:8px;align-items:center;margin-left:auto}
+  @media(min-width:900px){.head-actions{margin-left:0}}
+  .head-actions a{
+    display:inline-flex;align-items:center;gap:7px;
+    text-decoration:none;font-weight:700;font-size:.9rem;
+    padding:10px 12px;border-radius:999px;border:1px solid var(--line);
+  }
+  .head-actions a.cta{background:var(--brand);border-color:transparent;color:var(--brand-ink)}
+  .head-actions a .ig-label{display:none}
+  @media(min-width:560px){.head-actions a .ig-label{display:inline}}
+  @media(max-width:560px){
+    header.site .wrap{gap:10px}
+    .brand-lockup{gap:9px}
+    .brand-lockup .logo-svg{width:38px;height:38px}
+    .brand-txt{min-width:0}
+    .brand-txt b{font-size:1.05rem}
+    .brand-txt small{display:none}
+    .head-actions{gap:6px}
+    .head-actions a{padding:9px 10px;font-size:.86rem;min-height:44px}
+    .head-actions a.cta .wa-label{display:none}
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    text-decoration:none;font-weight:800;font-size:1rem;
+    padding:14px 20px;border-radius:12px;border:1px solid transparent;
+    min-height:52px;text-align:center;
+  }
+  .btn-brand{background:var(--brand);color:var(--brand-ink)}
+  .btn-wa{background:var(--wa);color:var(--wa-ink)}
+  .btn-ghost{background:rgba(10,12,8,.55);color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-dark{background:#14160f;color:#fff}
+  .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
+
+  /* ---------- Hero (split) ---------- */
+  .hero{background:#070806;color:#f4f6ef;border-bottom:1px solid rgba(255,255,255,.1)}
+  .hero-grid{display:grid}
+  @media(min-width:920px){
+    .hero-grid{grid-template-columns:1.02fr .98fr;min-height:min(86vh,740px)}
+  }
+  .hero-copy{
+    padding:30px 0 34px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  }
+  @media(min-width:920px){.hero-copy{padding:48px 44px 48px 0}}
+  .hero-copy .logo-svg{width:clamp(118px,32vw,158px);height:auto}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:8px;margin-top:20px;
+    font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    border:1px solid rgba(255,255,255,.22);color:#e8eae0;
+    padding:7px 12px;border-radius:999px;
+  }
+  .hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--brand);display:inline-block;flex:none}
+  .hero h1{
+    font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;
+    font-size:clamp(2.7rem,11.5vw,5.4rem);line-height:.98;letter-spacing:.01em;
+    margin:16px 0 0;
+  }
+  .hero h1 .g{color:var(--brand)}
+  .hero p.lead{color:#d8dbcd;max-width:46ch;margin:16px 0 0;font-size:1.06rem}
+  .hero .btn{margin-top:24px;width:100%}
+  @media(min-width:560px){.hero .btn{width:auto}}
+  .hero-note{margin:12px 0 0;font-size:.9rem;color:#a9ad9e;font-weight:600}
+  .hero-partners{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .hero-partners span{
+    font-size:.85rem;font-weight:700;color:#e8eae0;
+    border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);
+    padding:7px 11px;border-radius:999px;
+  }
+  .hero-partners span b{color:var(--brand);font-weight:800}
+  .hero-media{position:relative;min-height:320px}
+  @media(min-width:920px){.hero-media{min-height:0}}
+  .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(7,8,6,.25) 0%, rgba(7,8,6,0) 30%, rgba(7,8,6,0) 70%, rgba(7,8,6,.45) 100%);
+  }
+  @media(min-width:920px){
+    .hero-media::after{background:linear-gradient(90deg, #070806 0%, rgba(7,8,6,0) 18%, rgba(7,8,6,0) 100%)}
+  }
+
+  /* ---------- Ticker ---------- */
+  .ticker{
+    background:#070806;color:#f4f6ef;overflow:hidden;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    padding:12px 0;
+  }
+  .ticker-track{
+    display:flex;width:max-content;align-items:center;
+    font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.14em;
+    font-size:.95rem;white-space:nowrap;
+  }
+  .ticker-track span{padding:0 18px}
+  .ticker-track i{
+    width:8px;height:8px;background:var(--brand);flex:none;
+    transform:rotate(45deg);border-radius:1px;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .ticker-track{animation:tick 30s linear infinite}
+    @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  }
+
+  /* ---------- Sections ---------- */
+  section.block{padding:54px 0 8px}
+  .kicker{
+    font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-text);
+    display:flex;align-items:center;gap:10px;margin:0 0 10px;
+  }
+  .kicker::after{content:"";height:1px;background:var(--line);flex:1}
+  h2{
+    font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;
+    font-size:clamp(1.9rem,8vw,3rem);line-height:1.02;margin:0 0 12px;letter-spacing:.01em;
+  }
+  h2 .g{color:var(--brand-text)}
+  .sub{color:var(--ink-2);max-width:58ch;margin:0 0 26px;font-size:1.02rem}
+
+  /* Caminhos (iniciante x experiente) */
+  .paths{display:grid;gap:16px}
+  @media(min-width:820px){.paths{grid-template-columns:1fr 1fr}}
+  .path{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 20px;display:flex;flex-direction:column;
+  }
+  .path.hot{border-color:color-mix(in srgb, var(--brand) 55%, transparent)}
+  .path .flag{
+    align-self:flex-start;font-size:.74rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    background:var(--bg-3);color:var(--ink-2);padding:6px 10px;border-radius:999px;margin-bottom:14px;
+  }
+  .path.hot .flag{background:var(--brand);color:var(--brand-ink)}
+  .path h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.6rem;margin:0 0 8px;letter-spacing:.02em;line-height:1.05}
+  .path p{color:var(--ink-2);margin:0 0 16px}
+  .path ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px}
+  .path li{display:flex;gap:9px;font-weight:600;font-size:.96rem}
+  .path li::before{content:"";width:8px;height:8px;background:var(--brand);border-radius:2px;flex:none;margin-top:7px;transform:rotate(45deg)}
+  .path .btn{margin-top:auto;width:100%}
+  @media(min-width:560px){.path .btn{width:auto;align-self:flex-start}}
+
+  /* Passos */
+  .steps{display:grid;gap:12px;margin-top:16px}
+  @media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .step b{font-family:"Anton",sans-serif;font-weight:400;font-size:2rem;color:var(--brand-text);display:block;line-height:1}
+  .step h3{margin:10px 0 6px;font-size:1.05rem}
+  .step p{color:var(--ink-2);margin:0}
+
+  /* Modalidades */
+  .modes{display:grid;gap:16px}
+  @media(min-width:820px){.modes{grid-template-columns:1fr 1fr}}
+  .mode{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  .mode figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#070806}
+  .mode figure img{width:100%;height:100%;object-fit:cover}
+  .mode .body{padding:20px;display:flex;flex-direction:column;flex:1}
+  .mode h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.55rem;margin:0 0 8px;letter-spacing:.02em}
+  .mode p{color:var(--ink-2);margin:0 0 14px}
+  .mode ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+  .mode li{display:flex;gap:9px;font-weight:600;font-size:.96rem}
+  .mode li::before{content:"";width:8px;height:8px;background:var(--brand);border-radius:2px;flex:none;margin-top:7px;transform:rotate(45deg)}
+  .mode .body .btn{width:100%;margin-top:auto}
+  @media(min-width:560px){.mode .body .btn{width:auto;align-self:flex-start}}
+
+  /* Murph */
+  .murph{
+    margin-top:16px;border-radius:var(--radius);overflow:hidden;position:relative;
+    background:#0b0f08;color:#f4f6ef;border:1px solid color-mix(in srgb, var(--brand) 45%, transparent);
+  }
+  .murph-inner{padding:24px 20px}
+  @media(min-width:720px){.murph-inner{padding:34px}}
+  .murph .flag{
+    display:inline-block;background:var(--amber);color:var(--amber-ink);
+    font-family:"Anton",sans-serif;letter-spacing:.08em;text-transform:uppercase;
+    font-size:.85rem;padding:5px 10px;border-radius:5px;
+  }
+  .murph h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,9vw,3.2rem);line-height:.98;margin:14px 0 10px}
+  .murph h3 span{color:var(--brand)}
+  .murph p{color:#d5d8cb;max-width:56ch;margin:0 0 20px}
+  .murph-ctas{display:flex;flex-direction:column;gap:10px}
+  @media(min-width:560px){.murph-ctas{flex-direction:row;flex-wrap:wrap}}
+  .murph .note{font-size:.86rem;color:#a9ad9e;margin-top:14px}
+
+  /* Horários */
+  .hours{display:grid;gap:16px}
+  @media(min-width:820px){.hours{grid-template-columns:1.1fr .9fr}}
+  .panel{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+  .panel h3{margin:0;font-size:1.05rem;font-weight:800}
+  .status-pill{
+    font-size:.82rem;font-weight:800;padding:6px 11px;border-radius:999px;
+    background:var(--bg-3);color:var(--ink-2);white-space:nowrap;
+  }
+  .status-pill.open{background:var(--brand);color:var(--brand-ink)}
+  .hrow{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .hrow .d{font-weight:700}
+  .hrow .t{font-weight:800;color:var(--brand-text);white-space:nowrap;text-align:right}
+  .hrow .t small{display:block;color:var(--ink-3);font-weight:600;white-space:normal}
+  .panel p{color:var(--ink-2);margin:0 0 16px}
+
+  /* Comunidade / fatos */
+  .facts{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(min-width:820px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  .fact{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-width:0}
+  .fact b{font-family:"Anton",sans-serif;font-weight:400;font-size:1.45rem;display:block;line-height:1.08;text-transform:uppercase;letter-spacing:.02em;overflow-wrap:anywhere}
+  .fact b .g{color:var(--brand-text)}
+  .fact p{color:var(--ink-2);margin:8px 0 0;font-size:.95rem}
+  .ig-band{
+    margin-top:16px;display:flex;flex-direction:column;gap:14px;
+    background:#0b0f08;color:#f4f6ef;border-radius:var(--radius);padding:22px 20px;
+  }
+  @media(min-width:720px){.ig-band{flex-direction:row;align-items:center;justify-content:space-between}}
+  .ig-band h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.4rem;margin:0 0 6px;letter-spacing:.02em}
+  .ig-band p{color:#c9cdc0;margin:0;max-width:52ch}
+  .ig-band .btn{flex:none}
+
+  /* Planos */
+  .plans{display:grid;gap:12px}
+  .plan{
+    display:flex;flex-direction:column;gap:12px;
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  }
+  @media(min-width:720px){.plan{flex-direction:row;align-items:center;justify-content:space-between}}
+  .plan h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.3rem;margin:0;letter-spacing:.02em}
+  .plan p{color:var(--ink-2);margin:4px 0 0;max-width:46ch}
+  .plan .price{font-weight:800;color:var(--brand-text);white-space:nowrap}
+  .plan .btn{flex:none}
+  .plans-note{color:var(--ink-2);margin:16px 0 0}
+  .plans-note b{color:var(--ink)}
+
+  /* FAQ */
+  details{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px;
+  }
+  summary{cursor:pointer;font-weight:800;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.3rem;color:var(--brand-text);font-weight:800}
+  details[open ] summary::after{content:"–"}
+  details p{color:var(--ink-2);margin:0 0 16px}
+
+  /* Local */
+  .local{display:grid;gap:16px}
+  @media(min-width:820px){.local{grid-template-columns:1fr 1fr}}
+  .addr{font-size:1.25rem;font-weight:800;line-height:1.35;margin:0 0 6px}
+  .addr-sub{color:var(--ink-2);margin:0 0 18px}
+  .local .btns{display:flex;flex-direction:column;gap:10px}
+  @media(min-width:560px){.local .btns{flex-direction:row;flex-wrap:wrap}}
+  .local-card{display:flex;flex-direction:column}
+  .local-card h3{margin:0 0 14px;font-size:1.05rem;font-weight:800;display:flex;align-items:center;gap:9px}
+  .local-card h3 svg{color:var(--brand-text);flex:none}
+  .local-card .addr{font-size:1.18rem}
+  .local-card .hours-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:0}
+  .local-card .hours-list li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:.98rem}
+  .local-card .hours-list li:first-child{border-top:0;padding-top:2px}
+  .local-card .hours-list .d{font-weight:700;color:var(--ink-2)}
+  .local-card .hours-list .t{font-weight:800;color:var(--brand-text);white-space:nowrap;text-align:right}
+  .local-card .btns{display:flex;flex-direction:column;gap:10px;margin-top:auto}
+  .local-card .btns .btn{width:100%}
+
+  /* Final CTA */
+  .final{
+    margin:52px 0 0;background:#070806;color:#f4f6ef;border-radius:var(--radius);
+    padding:30px 22px;position:relative;overflow:hidden;
+    display:flex;flex-direction:column;gap:18px;
+  }
+  @media(min-width:720px){.final{padding:44px;flex-direction:row;align-items:center;gap:34px}}
+  .final .logo-svg{width:110px;height:110px;flex:none}
+  @media(min-width:720px){.final .logo-svg{width:150px;height:150px}}
+  .final h2{color:#fff;margin:0 0 10px}
+  .final h2 span{color:var(--brand)}
+  .final p{color:#cfd2c4;max-width:52ch;margin:0}
+  .final .btn{margin-top:16px;width:100%}
+  @media(min-width:560px){.final .btn{width:auto}}
+
+  footer.site{padding:34px 0 110px;color:var(--ink-3);font-size:.9rem}
+  footer.site .wrap{display:grid;gap:14px}
+  footer.site a{font-weight:700;color:var(--ink-2)}
+  .foot-lockup{display:flex;align-items:center;gap:11px}
+  .foot-lockup .logo-svg{width:44px;height:44px}
+  .foot-brand{font-family:"Anton",sans-serif;color:var(--ink);font-size:1.1rem;letter-spacing:.04em;text-transform:uppercase}
+  .foot-brand span{color:var(--brand-text)}
+
+  /* Floating WhatsApp */
+  .float-wa{
+    position:fixed;right:16px;z-index:40;
+    bottom:calc(16px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--brand);color:var(--brand-ink);text-decoration:none;font-weight:800;
+    padding:13px 18px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.35);
+    min-height:52px;font-size:.98rem;
+  }
+  .float-wa svg{flex:none}
+  @media (prefers-reduced-motion: no-preference){
+    .float-wa{transition:transform .15s ease}
+    .float-wa:active{transform:scale(.97)}
+  }
+</style>
+</head>
+<body>
+
+<div class="preview-banner" role="note">
+  <div class="wrap">
+    <strong>Prévia sem compromisso</strong>
+    <span>Site demonstrativo da Titans Maracanaú, feito por Renato Marinho, desenvolvedor front-end — para vocês verem como ficaria o site próprio do box.</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand-lockup" href="#topo" aria-label="Titans Maracanaú — voltar ao topo">
+      <svg class="logo-svg" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+        <circle cx="120" cy="120" r="118" fill="#060606"/>
+        <defs><path id="tpHead" d="M120,120 m-95,0 a95,95 0 1,1 190,0 a95,95 0 1,1 -190,0" fill="none"/></defs>
+        <text font-family="Anton, sans-serif" font-size="19" letter-spacing="2" fill="#3cdc28"><textPath href="#tpHead" textLength="594" lengthAdjust="spacingAndGlyphs">DESAFIE-SE • SUPERE-SE • CONQUISTE •</textPath></text>
+        <path fill="#3cdc28" d="M84 114 L84 88 Q84 58 112 58 L128 58 Q156 58 156 88 L156 114 L139 114 L139 90 Q139 77 128 77 L112 77 Q101 77 101 90 L101 114 Z"/>
+        <circle cx="120" cy="146" r="54" fill="#3cdc28"/>
+        <path fill="#060606" d="M79 112 L161 112 L151 127 L131 127 L131 151 L143 174 L120 160 L97 174 L109 151 L109 127 L89 127 Z"/>
+      </svg>
+      <span class="brand-txt">
+        <b>Titans <span>Maracanaú</span></b>
+        <small>CrossFit • Hybrid</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Seções do site">
+      <a href="#programas">Programas</a>
+      <a href="#horarios">Horários</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#local">Localização</a>
+    </nav>
+    <nav class="head-actions" aria-label="Contatos rápidos">
+      <a href="https://www.instagram.com/titans.maracanau?igsh=d215dHB5MWFzZGJ6" target="_blank" rel="noopener" aria-label="Instagram da Titans Maracanaú">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+        <span class="ig-label">@titans.maracanau</span>
+      </a>
+      <a class="cta" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Titans%20Maracana%C3%BA%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="WhatsApp da Titans Maracanaú">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+        <span class="wa-label">WhatsApp</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <svg class="logo-svg" viewBox="0 0 240 240" role="img" aria-label="Logo da Titans Maracanaú: kettlebell verde com a letra T sobre círculo preto, com o lema Desafie-se, Supere-se, Conquiste ao redor">
+          <circle cx="120" cy="120" r="118" fill="#060606"/>
+          <defs><path id="tpHero" d="M120,120 m-95,0 a95,95 0 1,1 190,0 a95,95 0 1,1 -190,0" fill="none"/></defs>
+          <text font-family="Anton, sans-serif" font-size="19" letter-spacing="2" fill="#3cdc28"><textPath href="#tpHero" textLength="594" lengthAdjust="spacingAndGlyphs">DESAFIE-SE • SUPERE-SE • CONQUISTE •</textPath></text>
+          <path fill="#3cdc28" d="M84 114 L84 88 Q84 58 112 58 L128 58 Q156 58 156 88 L156 114 L139 114 L139 90 Q139 77 128 77 L112 77 Q101 77 101 90 L101 114 Z"/>
+          <circle cx="120" cy="146" r="54" fill="#3cdc28"/>
+          <path fill="#060606" d="M79 112 L161 112 L151 127 L131 127 L131 151 L143 174 L120 160 L97 174 L109 151 L109 127 L89 127 Z"/>
+        </svg>
+        <span class="hero-tag"><i></i> Box de CrossFit e Hybrid — Jereissati, Maracanaú / CE</span>
+        <h1>Desafie-se.<br /><span class="g">Supere-se.</span><br />Conquiste.</h1>
+        <p class="lead">CrossFit e Hybrid para quem está começando do zero e para quem já compete. O primeiro passo é um só: uma aula experimental, sem compromisso.</p>
+        <a class="btn btn-brand" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20na%20Titans%20Maracana%C3%BA." target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+          Agendar aula experimental
+        </a>
+        <p class="hero-note">Pelo WhatsApp (85) 99411-1722 · Seg a sex, 5h30 às 22h · Sábado, 10h às 12h</p>
+        <div class="hero-partners" aria-label="Formas de acesso aceitas">
+          <span>Aceita <b>Wellhub</b></span>
+          <span>Aceita <b>TotalPass</b></span>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/img1.webp" alt="" />
+      </div>
+    </div>
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Corrida</span><i></i><span>Sled</span><i></i><span>Remo</span><i></i><span>Kettlebell</span><i></i><span>Barra fixa</span><i></i><span>Subida de corda</span><i></i><span>Wall ball</span><i></i><span>Levantamento de peso</span><i></i><span>Box jump</span><i></i><span>Burpee</span><i></i>
+        <span>Corrida</span><i></i><span>Sled</span><i></i><span>Remo</span><i></i><span>Kettlebell</span><i></i><span>Barra fixa</span><i></i><span>Subida de corda</span><i></i><span>Wall ball</span><i></i><span>Levantamento de peso</span><i></i><span>Box jump</span><i></i><span>Burpee</span><i></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR ONDE COMEÇAR -->
+  <section class="block" id="comecar">
+    <div class="wrap">
+      <p class="kicker">Por onde começar</p>
+      <h2>Novo no box ou<br />já treina? <span class="g">Tem um caminho.</span></h2>
+      <p class="sub">Quem nunca treinou começa com calma, aprendendo os movimentos. Quem já treina entra direto na grade. Os dois caminhos começam com uma conversa no WhatsApp.</p>
+
+      <div class="paths">
+        <article class="path hot">
+          <span class="flag">Nunca treinei</span>
+          <h3>Começando do zero</h3>
+          <p>Você não precisa estar em forma para começar — é o treino que coloca você em forma. Na Titans, o início é acompanhado de perto:</p>
+          <ul>
+            <li>Aula experimental para conhecer o box e a turma</li>
+            <li>Fundamentos: os movimentos base, no seu ritmo</li>
+            <li>Cargas e exercícios adaptados ao seu nível</li>
+          </ul>
+          <a class="btn btn-brand" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Nunca%20treinei%20e%20quero%20come%C3%A7ar%20do%20zero.%20Como%20funciona%20a%20aula%20experimental%20e%20os%20primeiros%20treinos%3F" target="_blank" rel="noopener">Começar pela aula experimental</a>
+        </article>
+
+        <article class="path">
+          <span class="flag">Já treino</span>
+          <h3>Já treina CrossFit ou Hybrid</h3>
+          <p>Se você já conhece o ritmo, é só chegar: treine na grade completa do box e prepare-se para os desafios da casa.</p>
+          <ul>
+            <li>Turmas de CrossFit e Hybrid ao longo do dia</li>
+            <li>Preparação para desafios como o Murph Hybrid</li>
+            <li>Wellhub e TotalPass aceitos</li>
+          </ul>
+          <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20J%C3%A1%20treino%20CrossFit%2FHybrid%20e%20quero%20conhecer%20a%20Titans.%20Pode%20me%20passar%20planos%20e%20hor%C3%A1rios%20das%20turmas%3F" target="_blank" rel="noopener">Falar com a equipe</a>
+        </article>
+      </div>
+
+      <div class="steps" aria-label="Como começar em três passos">
+        <div class="step">
+          <b>01</b>
+          <h3>Aula experimental</h3>
+          <p>Chama no WhatsApp, agenda o melhor dia e vem fazer uma aula de verdade, sem compromisso.</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>Fundamentos</h3>
+          <p>Nas primeiras aulas, você aprende os movimentos base com o acompanhamento da equipe, no seu nível.</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>Matrícula</h3>
+          <p>Escolhe CrossFit, Hybrid ou os dois — ou usa seu Wellhub/TotalPass — e entra de vez para a turma.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMAS -->
+  <section class="block" id="programas">
+    <div class="wrap">
+      <p class="kicker">Programas</p>
+      <h2>CrossFit e Hybrid.<br />Um box, <span class="g">dois programas.</span></h2>
+      <p class="sub">Força, condicionamento e resistência — no seu ritmo, com acompanhamento da equipe Titans. Os horários de cada turma você confirma no WhatsApp, para pegar a grade atualizada.</p>
+
+      <div class="modes">
+        <article class="mode">
+          <figure><img src="assets/img2.webp" alt="Ilustração em verde e preto de atletas treinando CrossFit: barra fixa, kettlebell e subida de corda no box" loading="lazy" /></figure>
+          <div class="body">
+            <h3>CrossFit</h3>
+            <p>WODs variados todo dia: levantamento de peso, ginástica e condicionamento metabólico, com adaptações para cada nível.</p>
+            <ul>
+              <li>Treinos em turma, com coach acompanhando</li>
+              <li>Progressão para iniciantes e avançados</li>
+              <li>Comunidade que treina e compete junta</li>
+            </ul>
+            <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20saber%20os%20hor%C3%A1rios%20das%20turmas%20de%20CrossFit%20da%20Titans." target="_blank" rel="noopener">Consultar turmas de CrossFit</a>
+          </div>
+        </article>
+
+        <article class="mode">
+          <figure><img src="assets/img3.webp" alt="Ilustração em verde e preto de atleta de treino Hybrid empurrando sled com pesos na pista do box" loading="lazy" /></figure>
+          <div class="body">
+            <h3>Hybrid</h3>
+            <p>Corrida + estações de força e resistência, no formato das provas híbridas: preparo completo para quem quer performance dentro e fora do box.</p>
+            <ul>
+              <li>Base de corrida com trabalho de força</li>
+              <li>Estações funcionais: sled, remo, cargas e mais</li>
+              <li>Preparação para desafios como o Murph Hybrid</li>
+            </ul>
+            <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20saber%20os%20hor%C3%A1rios%20das%20turmas%20Hybrid%20da%20Titans." target="_blank" rel="noopener">Consultar turmas Hybrid</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- MURPH HYBRID -->
+      <div class="murph" id="murph">
+        <div class="murph-inner">
+          <span class="flag">Desafio Titans</span>
+          <h3>Murph <span>Hybrid</span></h3>
+          <p>O Murph é o desafio clássico do CrossFit — e na Titans ele ganha a versão Hybrid. É o tipo de treino que marca o ano de quem faz: você entra para testar seus limites e sai sabendo do que é capaz. Garanta sua vaga na inscrição e venha preparado.</p>
+          <div class="murph-ctas">
+            <a class="btn btn-brand" href="https://inscricoes.agon.global/murph-hybrid-titans-4486fd98" target="_blank" rel="noopener">Inscrever no Murph Hybrid</a>
+            <a class="btn btn-wa" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20vagas%20e%20categorias%20do%20Murph%20Hybrid%20da%20Titans." target="_blank" rel="noopener">Dúvidas no WhatsApp</a>
+          </div>
+          <p class="note">Inscrição oficial pelo botão acima — é o mesmo link da bio do Instagram da Titans (@titans.maracanau). Dúvidas sobre vagas e categorias: chama no WhatsApp (85) 99411-1722.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORÁRIOS -->
+  <section class="block" id="horarios">
+    <div class="wrap">
+      <p class="kicker">Horários</p>
+      <h2>Box aberto cedo.<br />Fecha tarde.</h2>
+      <p class="sub">Dá para treinar antes do trabalho, no almoço ou no fim do dia. Os horários específicos de cada turma são confirmados no WhatsApp, para você receber a grade certa da semana.</p>
+
+      <div class="hours">
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Horário de funcionamento</h3>
+            <span class="status-pill" id="openStatus">Sábado: 10h às 12h</span>
+          </div>
+          <div class="hrow"><span class="d">Segunda a sexta</span><span class="t">5h30 — 22h</span></div>
+          <div class="hrow"><span class="d">Sábado</span><span class="t">10h — 12h</span></div>
+          <div class="hrow"><span class="d">Domingo</span><span class="t">A confirmar<small>Confirme o funcionamento no WhatsApp.</small></span></div>
+        </div>
+        <div class="panel">
+          <h3 style="margin-bottom:14px">Horários das turmas</h3>
+          <p>CrossFit e Hybrid têm turmas ao longo do dia, dentro do horário de funcionamento. Como a grade pode mudar, a confirmação é feita na hora, direto com a equipe:</p>
+          <a class="btn btn-brand" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Pode%20me%20passar%20os%20hor%C3%A1rios%20das%20turmas%20da%20Titans%20Maracana%C3%BA%3F" target="_blank" rel="noopener" style="width:100%">Pedir grade de turmas no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMUNIDADE -->
+  <section class="block" id="comunidade">
+    <div class="wrap">
+      <p class="kicker">O box</p>
+      <h2>Treino forte,<br />comunidade <span class="g">de verdade.</span></h2>
+      <p class="sub">A Titans é o box do Jereissati para quem quer treinar sério sem treinar sozinho. O dia a dia — treinos, desafios e a turma em ação — está no Instagram do box.</p>
+
+      <div class="facts">
+        <div class="fact">
+          <b>2 <span class="g">programas</span></b>
+          <p>CrossFit e Hybrid no mesmo box, para variar o estímulo e evoluir completo.</p>
+        </div>
+        <div class="fact">
+          <b>Wellhub <span class="g">+ TotalPass</span></b>
+          <p>Os dois benefícios de treino são aceitos. É só chegar com o benefício ativo.</p>
+        </div>
+        <div class="fact">
+          <b>Murph <span class="g">Hybrid</span></b>
+          <p>O desafio da casa, com inscrição aberta pelo link oficial do evento.</p>
+        </div>
+        <div class="fact">
+          <b>No <span class="g">Jereissati</span></b>
+          <p>R. 17, 122 — Setor A, em Maracanaú. Perto de casa, sem desculpa para faltar.</p>
+        </div>
+      </div>
+
+      <div class="ig-band">
+        <div>
+          <h3>A turma em ação, todo dia</h3>
+          <p>Treinos, bastidores e novidades do box no Instagram <strong>@titans.maracanau</strong> — segue lá e já chega conhecendo a casa.</p>
+        </div>
+        <a class="btn btn-brand" href="https://www.instagram.com/titans.maracanau?igsh=d215dHB5MWFzZGJ6" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+          Ver o Instagram da Titans
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section class="block" id="planos">
+    <div class="wrap">
+      <p class="kicker">Planos</p>
+      <h2>Escolhe o plano.<br />A gente cuida do treino.</h2>
+      <p class="sub">Valores e condições são passados direto pela equipe — sem taxa escondida na página. Chama no WhatsApp e recebe a proposta certa para o seu objetivo.</p>
+
+      <div class="plans">
+        <div class="plan">
+          <div>
+            <h3>CrossFit</h3>
+            <p>Turmas de CrossFit dentro do horário de funcionamento do box.</p>
+          </div>
+          <span class="price">Consulte valores</span>
+          <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20consultar%20os%20valores%20do%20plano%20de%20CrossFit%20da%20Titans." target="_blank" rel="noopener">Consultar no WhatsApp</a>
+        </div>
+        <div class="plan">
+          <div>
+            <h3>Hybrid</h3>
+            <p>Treinos híbridos de corrida e força, com preparação para desafios.</p>
+          </div>
+          <span class="price">Consulte valores</span>
+          <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20consultar%20os%20valores%20do%20plano%20Hybrid%20da%20Titans." target="_blank" rel="noopener">Consultar no WhatsApp</a>
+        </div>
+        <div class="plan">
+          <div>
+            <h3>CrossFit + Hybrid</h3>
+            <p>As duas modalidades para quem quer o preparo completo da Titans.</p>
+          </div>
+          <span class="price">Consulte valores</span>
+          <a class="btn btn-dark" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20consultar%20os%20valores%20do%20plano%20CrossFit%20%2B%20Hybrid%20da%20Titans." target="_blank" rel="noopener">Consultar no WhatsApp</a>
+        </div>
+      </div>
+
+      <p class="plans-note">Já tem benefício de treino? <b>A Titans aceita Wellhub e TotalPass</b> — é só chegar com o benefício ativo e confirmar a disponibilidade da turma no WhatsApp antes de vir.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <p class="kicker">Dúvidas frequentes</p>
+      <h2>Antes de <span class="g">chegar</span></h2>
+      <p class="sub">Não achou sua dúvida aqui? Chama no WhatsApp (85) 99411-1722 que a equipe responde.</p>
+
+      <details>
+        <summary>Nunca fiz CrossFit. Posso treinar?</summary>
+        <p>Pode. Os treinos têm adaptações para cada nível e a equipe acompanha sua progressão desde os fundamentos. A aula experimental é justamente para você começar sem pressão.</p>
+      </details>
+      <details>
+        <summary>Como funciona a aula experimental?</summary>
+        <p>Você agenda pelo WhatsApp, escolhe o melhor dia e horário e faz uma aula de verdade com a turma. Traz roupa de treino e garrafa de água — e chega uns minutos antes para conhecer o box.</p>
+      </details>
+      <details>
+        <summary>Vocês aceitam Wellhub e TotalPass?</summary>
+        <p>Sim, a Titans aceita os dois. Traga seu benefício ativo e confirme a turma no WhatsApp antes de vir.</p>
+      </details>
+      <details>
+        <summary>Quanto custa o plano?</summary>
+        <p>Os valores são passados direto pela equipe no WhatsApp (85) 99411-1722, de acordo com a modalidade e o plano que você escolher — CrossFit, Hybrid ou os dois.</p>
+      </details>
+      <details>
+        <summary>Como me inscrevo no Murph Hybrid?</summary>
+        <p>Pelo botão de inscrição na seção do Murph Hybrid aqui da página — é o mesmo link oficial da bio do Instagram @titans.maracanau. Se preferir, chama no WhatsApp que a equipe te passa todas as informações.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section class="block" id="local">
+    <div class="wrap">
+      <p class="kicker">Localização</p>
+      <h2>No coração do Jereissati</h2>
+      <div class="local">
+        <div class="panel">
+          <p class="addr">R. 17, 122 — Jereissati, Setor A<br />Maracanaú — CE</p>
+          <p class="addr-sub">WhatsApp: (85) 99411-1722 · Instagram: @titans.maracanau<br />Seg a sex, 5h30 às 22h · Sábado, 10h às 12h</p>
+          <div class="btns">
+            <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=R.+17,+122+-+Jereissati,+Maracana%C3%BA+-+CE" target="_blank" rel="noopener">Como chegar</a>
+            <a class="btn btn-brand" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20na%20Titans%20Maracana%C3%BA." target="_blank" rel="noopener">Agendar aula experimental</a>
+          </div>
+        </div>
+        <div class="panel local-card">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Onde estamos
+          </h3>
+          <p class="addr">R. 17, 122 – Jereissati, Setor A<br />Maracanaú – CE</p>
+          <p class="addr-sub">Perto de casa, no Jereissati — é só colocar o endereço no Maps e traçar a rota até o box.</p>
+          <ul class="hours-list" aria-label="Horários de funcionamento">
+            <li><span class="d">Segunda a sexta</span><span class="t">5h30 às 22h</span></li>
+            <li><span class="d">Sábado</span><span class="t">10h às 12h</span></li>
+          </ul>
+          <div class="btns">
+            <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+17%2C+122+-+Jereissati%2C+Setor+A%2C+Maracana%C3%BA+-+CE" target="_blank" rel="noopener">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Abrir no Google Maps
+            </a>
+            <a class="btn btn-wa" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Titans%20Maracana%C3%BA%20e%20quero%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+              Chamar no WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="final">
+        <svg class="logo-svg" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+          <circle cx="120" cy="120" r="118" fill="#060606"/>
+          <defs><path id="tpFoot" d="M120,120 m-95,0 a95,95 0 1,1 190,0 a95,95 0 1,1 -190,0" fill="none"/></defs>
+          <text font-family="Anton, sans-serif" font-size="19" letter-spacing="2" fill="#3cdc28"><textPath href="#tpFoot" textLength="594" lengthAdjust="spacingAndGlyphs">DESAFIE-SE • SUPERE-SE • CONQUISTE •</textPath></text>
+          <path fill="#3cdc28" d="M84 114 L84 88 Q84 58 112 58 L128 58 Q156 58 156 88 L156 114 L139 114 L139 90 Q139 77 128 77 L112 77 Q101 77 101 90 L101 114 Z"/>
+          <circle cx="120" cy="146" r="54" fill="#3cdc28"/>
+          <path fill="#060606" d="M79 112 L161 112 L151 127 L131 127 L131 151 L143 174 L120 160 L97 174 L109 151 L109 127 L89 127 Z"/>
+        </svg>
+        <div>
+          <h2>Desafie-se. Supere-se. <span>Conquiste.</span></h2>
+          <p>Sua primeira aula na Titans está a uma mensagem de distância. Agenda agora e vem conhecer o box.</p>
+          <a class="btn btn-brand" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20na%20Titans%20Maracana%C3%BA." target="_blank" rel="noopener">Agendar pelo WhatsApp — (85) 99411-1722</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-lockup">
+      <svg class="logo-svg" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+        <circle cx="120" cy="120" r="118" fill="#060606"/>
+        <defs><path id="tpMini" d="M120,120 m-95,0 a95,95 0 1,1 190,0 a95,95 0 1,1 -190,0" fill="none"/></defs>
+        <text font-family="Anton, sans-serif" font-size="19" letter-spacing="2" fill="#3cdc28"><textPath href="#tpMini" textLength="594" lengthAdjust="spacingAndGlyphs">DESAFIE-SE • SUPERE-SE • CONQUISTE •</textPath></text>
+        <path fill="#3cdc28" d="M84 114 L84 88 Q84 58 112 58 L128 58 Q156 58 156 88 L156 114 L139 114 L139 90 Q139 77 128 77 L112 77 Q101 77 101 90 L101 114 Z"/>
+        <circle cx="120" cy="146" r="54" fill="#3cdc28"/>
+        <path fill="#060606" d="M79 112 L161 112 L151 127 L131 127 L131 151 L143 174 L120 160 L97 174 L109 151 L109 127 L89 127 Z"/>
+      </svg>
+      <div class="foot-brand">Titans <span>Maracanaú</span></div>
+    </div>
+    <div>R. 17, 122 — Jereissati, Setor A, Maracanaú — CE · Seg a sex 5h30 às 22h · Sábado 10h às 12h · <a href="https://www.instagram.com/titans.maracanau?igsh=d215dHB5MWFzZGJ6" target="_blank" rel="noopener">@titans.maracanau</a></div>
+    <div>Prévia sem compromisso do site da Titans Maracanaú, criada por Renato Marinho — desenvolvedor front-end — para demonstrar como ficaria o site próprio do box. Horários das turmas e valores de planos: confirmar no WhatsApp (85) 99411-1722.</div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/5585994111722?text=Ol%C3%A1!%20Quero%20agendar%20uma%20aula%20experimental%20na%20Titans%20Maracana%C3%BA." target="_blank" rel="noopener" aria-label="Agendar aula experimental pelo WhatsApp">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+  Aula experimental
+</a>
+
+<script>
+(function(){
+  // Status aberto/fechado a partir dos horários reais do box, no fuso de Fortaleza.
+  var el = document.getElementById('openStatus');
+  if(!el) return;
+  try{
+    var now = new Date(new Date().toLocaleString('en-US',{timeZone:'America/Fortaleza'}));
+    var day = now.getDay(); // 0 dom, 6 sáb
+    var mins = now.getHours()*60 + now.getMinutes();
+    var open = false, label = '';
+    if(day >= 1 && day <= 5){
+      open = mins >= 330 && mins < 1320; // 5h30 - 22h
+      label = open ? 'Aberto agora · fecha às 22h' : (mins < 330 ? 'Abre hoje às 5h30' : 'Fechado agora · abre amanhã às 5h30');
+    } else if(day === 6){
+      open = mins >= 600 && mins < 720; // 10h - 12h
+      label = open ? 'Aberto agora · fecha às 12h' : (mins < 600 ? 'Abre hoje às 10h' : 'Fechado agora · seg a sex, 5h30 às 22h');
+    } else {
+      label = 'Domingo: confirmar no WhatsApp';
+    }
+    el.textContent = (open ? '● ' : '○ ') + label;
+    if(open) el.classList.add('open');
+  }catch(e){ /* mantém o texto padrão */ }
+})();
+</script>
+</body>
+</html>
